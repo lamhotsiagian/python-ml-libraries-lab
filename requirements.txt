@@ -1,0 +1,10 @@
+# Versions every listing in the book was executed against.
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.9
+seaborn==0.13.2
+scikit-learn==1.8.0
+scipy==1.17.1
+pytest>=8.0
+Pygments>=2.17          # required by minted for syntax highlighting
+Pillow>=10.0            # only for tools/prepare_cover_image.py
